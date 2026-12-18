@@ -1,5 +1,2 @@
-
-User-agent:*
-Disallow:
-
-Sitemap: https://ps.zpj.io/sitemap.xml
+User-agent: *
+Disallow: /

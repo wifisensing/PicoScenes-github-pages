@@ -1,47 +1,156 @@
 <!doctype html>
-<html lang="en-US" data-theme="light">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="generator" content="VuePress 2.0.0-rc.19" />
-    <meta name="theme" content="VuePress Theme Hope 2.0.0-rc.68" />
-    <style>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>PicoScenes — 正在重生中 | Undergoing Rebirth</title>
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: rgba(18, 25, 38, 0.86);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.18);
+      --amber: #fbbf24;
+    }
+    @media (prefers-color-scheme: light) {
       :root {
-        --vp-c-bg: #fff;
+        --bg: #f8fafc;
+        --card: rgba(255, 255, 255, 0.92);
+        --border: rgba(15, 23, 42, 0.1);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --accent-glow: rgba(2, 132, 199, 0.12);
+        --amber: #d97706;
       }
-
-      [data-theme="dark"] {
-        --vp-c-bg: #1b1b1f;
-      }
-
-      html,
-      body {
-        background: var(--vp-c-bg);
-      }
-    </style>
-    <script>
-      const userMode = localStorage.getItem("vuepress-theme-hope-scheme");
-      const systemDarkMode =
-        window.matchMedia &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches;
-
-      if (userMode === "dark" || (userMode !== "light" && systemDarkMode)) {
-        document.documentElement.setAttribute("data-theme", "dark");
-      }
-    </script>
-    <meta property="og:url" content="https://ps.zpj.io/404.html"><meta property="og:description" content="404 Not Found"><meta property="og:type" content="website"><meta property="og:locale" content="en-US"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"","description":"404 Not Found"}</script><meta name="robots" content="all"><meta name="author" content="Zhiping Jiang"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="keywords" content="PicoScenes: Enabling Modern Wi-Fi ISAC Research!"><meta name="description" content="PicoScenes: Enabling Modern Wi-Fi ISAC Research!"><meta name="apple-mobile-web-app-capable" content="yes"><script>var _hmt = _hmt || [];
-        (function() {
-          var hm = document.createElement("script");
-          hm.src = "https://hm.baidu.com/hm.js?5dd2e8c97962d57b7b8fea1737c01743";
-          var s = document.getElementsByTagName("script")[0]; 
-          s.parentNode.insertBefore(hm, s);
-        })();</script><link rel="alternate" type="application/atom+xml" href="https://ps.zpj.io/atom.xml" title=" Atom Feed"><link rel="alternate" type="application/json" href="https://ps.zpj.io/feed.json" title=" JSON Feed"><link rel="alternate" type="application/rss+xml" href="https://ps.zpj.io/rss.xml" title=" RSS Feed"><link rel="icon" href="/favicon.ico"><title></title>
-    <link rel="preload" href="/assets/style-BBmSdd_7.css" as="style"><link rel="stylesheet" href="/assets/style-BBmSdd_7.css">
-    
-    
-  </head>
-  <body>
-    <div id="app"><!--[--><!--[--><!--[--><span tabindex="-1"></span><a href="#main-content" class="vp-skip-link sr-only">Skip to main content</a><!--]--><!--[--><div class="theme-container no-sidebar external-link-icon pure" vp-container><!--[--><header id="navbar" class="vp-navbar" vp-navbar><div class="vp-navbar-start"><button type="button" class="vp-toggle-sidebar-button" title="Toggle Sidebar"><span class="icon"></span></button><!--[--><a class="route-link vp-brand" href="/" aria-label="Take me home"><img class="vp-nav-logo" src="/logo.png" alt><!----><!----></a><!--]--></div><div class="vp-navbar-center"><!--[--><nav class="vp-nav-links"><div class="vp-nav-item hide-in-mobile"><a class="route-link auto-link" href="/" aria-label="Manual"><!--[--><i class="vp-icon iconfont icon-about" style=""></i><!--]-->Manual<!----></a></div><div class="vp-nav-item hide-in-mobile"><a class="route-link auto-link" href="/appnotes/appnotes.html" aria-label="Application Notes"><!--[--><i class="vp-icon iconfont icon-book" style=""></i><!--]-->Application Notes<!----></a></div><div class="vp-nav-item hide-in-mobile"><a class="auto-link external-link" href="/api_docs/" aria-label="API Docs" rel="noopener noreferrer" target="_blank"><!--[--><i class="vp-icon iconfont icon-article" style=""></i><!--]-->API Docs<!----></a></div><div class="vp-nav-item hide-in-mobile"><a class="auto-link external-link" href="https://github.com/wifisensing" aria-label="GitHub" rel="noopener noreferrer" target="_blank"><!--[--><i class="vp-icon iconfont icon-github" style=""></i><!--]-->GitHub<!----></a></div><div class="vp-nav-item hide-in-mobile"><a class="auto-link external-link" href="https://github.com/wifisensing/PicoScenes-Issue-Tracker/issues" aria-label="Issue Tracker" rel="noopener noreferrer" target="_blank"><!--[--><i class="vp-icon iconfont icon-article" style=""></i><!--]-->Issue Tracker<!----></a></div></nav><!--]--></div><div class="vp-navbar-end"><!--[--><!----><!----><!----><form class="search-box" role="search"><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" value><!----></form><!--]--><button type="button" class="vp-toggle-navbar-button" aria-label="Toggle Navbar" aria-expanded="false" aria-controls="nav-screen"><span><span class="vp-top"></span><span class="vp-middle"></span><span class="vp-bottom"></span></span></button></div></header><!----><!--]--><!----><div class="toggle-sidebar-wrapper"><span class="arrow start"></span></div><aside id="sidebar" class="vp-sidebar" vp-sidebar><!----><ul class="vp-sidebar-links"><li><section class="vp-sidebar-group"><p class="vp-sidebar-header clickable"><i class="vp-icon iconfont icon-star" style=""></i><a class="route-link auto-link vp-sidebar-title no-external-link-icon" href="/" aria-label="Overview"><!---->Overview<!----></a><!----></p><ul class="vp-sidebar-links"><li><a class="route-link auto-link vp-sidebar-link" href="/manual/gallery.html" aria-label="Gallery"><!---->Gallery<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/users.html" aria-label="Users"><!---->Users<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/hardware.html" aria-label="Supported Hardware"><!---->Supported Hardware<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/features_pricing.html" aria-label="Features &amp; License"><!---->Features &amp; License<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/installation.html" aria-label="PicoScenes Installation &amp; Upgrade"><!---->PicoScenes Installation &amp; Upgrade<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/scenarios.html" aria-label="CSI Measurement using PicoScenes"><!---->CSI Measurement using PicoScenes<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/parameters.html" aria-label="Command Line Interface and Program Option Reference"><!---->Command Line Interface and Program Option Reference<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/matlab.html" aria-label="PicoScenes MATLAB Toolbox Core"><!---->PicoScenes MATLAB Toolbox Core<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/utilities.html" aria-label="Utility Programs and Bash Scripts"><!---->Utility Programs and Bash Scripts<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/plugin.html" aria-label="Developing Your PicoScenes Plugins"><!---->Developing Your PicoScenes Plugins<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/pypicoscenes.html" aria-label="Python Interface of PicoScenes"><!---->Python Interface of PicoScenes<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/status.html" aria-label="Development Status"><!---->Development Status<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/resources.html" aria-label="Useful Resources"><!---->Useful Resources<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/troubleshooting.html" aria-label="Troubleshooting &amp; Support"><!---->Troubleshooting &amp; Support<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/eula.html" aria-label="PicoScenes Software End User License Agreement"><!---->PicoScenes Software End User License Agreement<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/credits.html" aria-label="Credits"><!---->Credits<!----></a></li><li><a class="route-link auto-link vp-sidebar-link" href="/manual/ni.html" aria-label="Selling NI USRP Devices"><!---->Selling NI USRP Devices<!----></a></li></ul></section></li></ul><!----></aside><!--[--><main id="main-content" class="vp-page not-found"><div class="not-found-hint"><p class="error-code">404</p><h1 class="error-title">Page not found</h1><p class="error-hint">That’s a Four-Oh-Four.</p></div><div class="actions"><button type="button" class="action-button">Go back</button><button type="button" class="action-button">Take me home</button></div></main><!--]--><footer class="vp-footer-wrapper" vp-footer><!----><div class="vp-copyright">Copyright © 2025 Zhiping Jiang </div></footer></div><!--]--><!--]--><!--[--><!----><!--[--><!--]--><div style="display:none;"></div><!--]--><!--]--></div>
-    <script type="module" src="/assets/app-CyTIGT6e.js" defer></script>
-  </body>
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, var(--accent-glow), transparent 58%),
+        var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 48px 40px;
+      text-align: center;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+    }
+    .logo {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      display: block;
+      object-fit: contain;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--amber);
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      margin-bottom: 24px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber);
+      animation: pulse 2.2s infinite ease-in-out;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    h1 {
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+    .zh-sub {
+      font-size: clamp(16px, 2.5vw, 19px);
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 auto 24px;
+      width: 72%;
+    }
+    .en-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .en-sub {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--muted);
+      opacity: 0.75;
+      letter-spacing: 0.03em;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="/logo.svg" alt="PicoScenes" onerror="this.style.display='none'" />
+    <div class="badge">
+      <span class="dot"></span>
+      <span>Service Temporarily Offline · 服务暂停公告</span>
+    </div>
+    <h1>PicoScenes 正在重生的过程中</h1>
+    <p class="zh-sub">暂时停止一切服务，敬请期待。</p>
+    <div class="divider"></div>
+    <p class="en-title">PicoScenes is Undergoing a Complete Rebirth</p>
+    <p class="en-sub">
+      All services, documentation, and downloads are temporarily offline.<br />
+      Stay tuned for the next generation.
+    </p>
+    <div class="footer">ps.zpj.io · PicoScenes Project</div>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(regs) {
+        for (var i = 0; i < regs.length; i++) regs[i].unregister();
+      });
+    }
+  </script>
+</body>
 </html>
